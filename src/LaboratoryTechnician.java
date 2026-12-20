@@ -11,4 +11,4 @@ public class LaboratoryTechnician extends MedicalStaff {
         System.out.println("Duties: Collecting samples, performing lab tests, and analyzing medical results.");
     }
 }
-//main branch
+//branch 5 commit 1
