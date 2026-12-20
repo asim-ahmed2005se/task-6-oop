@@ -20,4 +20,4 @@ public abstract class MedicalStaff {
 
     public abstract void performMedicalDuties();
 }
-//branch 1
+//branch 1 commit 2

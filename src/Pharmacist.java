@@ -11,4 +11,4 @@ public class Pharmacist extends MedicalStaff {
         System.out.println("Duties: Dispensing medications, verifying prescriptions, and advising patients on drug usage.");
     }
 }
-//branch 1
+//branch 1 commit 2
