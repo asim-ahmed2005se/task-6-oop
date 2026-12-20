@@ -11,4 +11,4 @@ public class Nurse extends MedicalStaff {
         System.out.println("Duties: Monitoring patient vitals, administering treatments, and assisting doctors.");
     }
 }
-//branch 4 commit 1
+//branch 4 commit 2
