@@ -11,4 +11,4 @@ public class Doctor extends MedicalStaff {
         System.out.println("Duties: Diagnosing patients, performing surgeries, and prescribing medications.");
     }
 }
-//main branch
+//branch 1
